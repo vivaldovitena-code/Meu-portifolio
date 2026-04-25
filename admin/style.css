@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.mae{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.mae a{
+    text-decoration: none;
+    color: black;
+   
+}
+
+.hero-site {
+    background-color: #ff9800; /* Laranja da imagem */
+    padding: 80px 0;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-site .container {
+    display: flex;
+    justify-content: space-between; /* Texto de um lado, imagem do outro */
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* --- Badge SMARTWATCH (O botão roxo/azul lá no topo) --- */
+.badge-smart {
+    background-color: #5d3fd3; /* Roxo da imagem */
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 20px;
+    border-radius: 50px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.badge-smart h1 {
+    font-size: 18px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.setas {
+    margin-left: 10px;
+    color: #ff9800;
+    font-style: normal;
+    font-weight: bold;
+}
+
+/* --- Texto Principal --- */
+.hero-text p {
+    font-size: 56px;
+    font-weight: 600;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    text-transform: none;
+}
+
+/* --- Botão Pegar Oferta (Amarelo) --- */
+.btn-oferta {
+    background-color: #ffc107; /* Amarelo */
+    color: #333;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.btn-oferta:hover {
+    transform: scale(1.05);
+}
+
+/* --- Imagem do Relógio --- */
+.hero-img img {
+    max-width: 350px;
+    filter: drop-shadow(20px 20px 30px rgba(0,0,0,0.3)); /* Sombra realista */
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+    .hero-site .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text p { font-size: 36px; }
+    .badge-smart { margin: 0 auto 20px auto; }
+}
+
+
+.categorias {
+    display: flex;
+   gap: 40px;
+   justify-content: center;
+  padding-bottom: 4rem;
+}
+
+.categoria h2 {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+}
+.categoria .categoria-item{
+  
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 210px;
+    height: 450;
+    border: 2px solid transparent;
+    border-radius: 40px;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.categoria .categoria-item h3{
+    font-size: 14px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    display: flex;
+    color: rgb(66, 66, 66);
+}
+.categoria .categoria-item img{
+    max-width: 100%;
+    height: auto;
+}.categoria .categoria-item p{
+    
+    text-align: center;
+}
